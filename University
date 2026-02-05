@@ -1,0 +1,27 @@
+class University {
+
+    void universityName() {
+        System.out.println("Anna University");
+    }
+
+    public static void main(String[] args) {
+        Student s = new Student();
+        s.universityName();
+        s.collegeName();
+        s.studentName();
+    }
+}
+
+class College extends University {
+
+    void collegeName() {
+        System.out.println("Engineering College");
+    }
+}
+
+class Student extends College {
+
+    void studentName() {
+        System.out.println("Student: Karthik");
+    }
+}
